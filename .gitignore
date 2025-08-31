@@ -1,0 +1,11 @@
+# Keep data out of the repo
+*.csv
+*.db
+data/
+reports/*.png
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+env/
